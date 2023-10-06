@@ -24,8 +24,8 @@ ML means some kind of markdown language, similar to HTML, XAML, or YAML. However
 *  !!! Hard protocol, viewItem start with "&lt;item&gt;".
 
 
-***
-
 
                    This application builds views with YBML format                                          
                      Copyright Zhenqun Shen 2023, Yoobee College                                           
+
+***
